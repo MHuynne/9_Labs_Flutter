@@ -1,7 +1,6 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:lab8_bmi_caculator/score_screen.dart';
-import 'package:page_transition/page_transition.dart';
 import 'package:swipeable_button_view/swipeable_button_view.dart';
 
 import 'age_weight_widget.dart';
@@ -78,12 +77,13 @@ class _HomeScreenState extends State<HomeScreen> {
                         onFinish: () async {
                           await Navigator.push(
                               context,
-                              PageTransition(
-                                  child: ScoreScreen(
+                              PageRouteBuilder(
+                                  pageBuilder: (context, animation, secondaryAnimation) => ScoreScreen(
                                     bmiScore: _bmiScore,
                                     age: _age,
                                   ),
-                                  type: PageTransitionType.fade));
+                                  transitionsBuilder: (context, animation, secondaryAnimation, child) =>
+                                      FadeTransition(opacity: animation, child: child)));
 
                           setState(() {
                             _isFinished = false;

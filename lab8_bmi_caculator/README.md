@@ -1,20 +1,39 @@
-# lab8_bmi_caculator
+# Lab 8 — BMI Calculator
 
-A new Flutter project.
+**Sinh viên:** Hà Thị Minh Huyền
 
-## Getting Started
+**MSV:** 23IT.B086
 
-This project is a starting point for a Flutter application.
+## Mô tả
 
-A few resources to get you started if this is your first Flutter project:
+Giao diện chọn giới tính, chiều cao, tuổi và cân nặng. Vuốt nút CALCULATE để tính BMI bằng cân nặng chia bình phương chiều cao tính bằng mét, rồi hiển thị đồng hồ kết quả.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Kiến thức sử dụng
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Widget tách theo chức năng, Slider, điều hướng màn hình, pretty_gauge và swipeable_button_view.
 
-## Demo
+## Chạy ứng dụng
 
-![Demo App](images/lab8_bmi_caculator.gif)
+```sh
+cd lab8_bmi_caculator
+flutter pub get
+flutter run -d chrome
+```
+
+## Kịch bản demo
+
+Điều chỉnh thông số, vuốt CALCULATE để xem kết quả; dùng Re-calculate để quay lại. Phân loại trong ứng dụng chỉ minh họa bài tập.
+
+## Ảnh và video
+
+Ảnh và video được ghi từ bản web chạy trên Chrome, khung hình 430 × 932.
+
+![Giao diện BMI Calculator](demo/01-screen.png)
+
+[Xem video MP4](demo/demo.mp4) · [Bản WebM](demo/demo.webm)
+
+Thông tin ghi hình và lỗi JavaScript (nếu có): [capture.json](demo/capture.json).
+
+### Kết quả thao tác
+
+![Kết quả](demo/02-result.png)

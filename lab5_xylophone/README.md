@@ -1,30 +1,35 @@
-# lab05_xylophone
+# Lab 5 — Xylophone
 
-A new Flutter project.
+**Sinh viên:** Hà Thị Minh Huyền
 
-## Getting Started
+**MSV:** 23IT.B086
 
-This project is a starting point for a Flutter application.
+## Mô tả
 
-A few resources to get you started if this is your first Flutter project:
+Đàn mô phỏng gồm bảy phím màu đỏ, cam, vàng, xanh lá, xanh dương, chàm và tím. Mỗi phím phát một tệp âm thanh WAV tương ứng.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Kiến thức sử dụng
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Expanded, Column, TextButton và thư viện audioplayers.
 
-## Discription
+## Chạy ứng dụng
 
-1. The Flutter app has 7 keys.
+```sh
+cd lab5_xylophone
+flutter pub get
+flutter run -d chrome
+```
 
-2. Each key has a unique color.
+## Kịch bản demo
 
-3. When a key is pressed, the app plays the corresponding sound.
-   
-4. The keys are evenly sized and take up the full screen width.
+Bấm lần lượt bảy phím, sau đó chơi một chuỗi nốt ngắn. Video trình duyệt chỉ ghi hình, không thu âm hệ thống.
 
-# Video Demo
+## Ảnh và video
 
-- Link my drive: https://drive.google.com/file/d/1OnVj5dbvMjFBXzdnq8JWHJZHtx95PoEX/view?usp=drive_link
+Ảnh và video được ghi từ bản web chạy trên Chrome, khung hình 430 × 932.
+
+![Giao diện Xylophone](demo/01-screen.png)
+
+[Xem video MP4](demo/demo.mp4) · [Bản WebM](demo/demo.webm)
+
+Thông tin ghi hình và lỗi JavaScript (nếu có): [capture.json](demo/capture.json).

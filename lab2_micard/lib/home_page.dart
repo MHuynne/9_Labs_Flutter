@@ -18,9 +18,9 @@ class _HomePageState extends State<HomePage> {
         children: [
           CircleAvatar(
             radius: 50,
-            backgroundImage: NetworkImage('https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?q=80&w=1776&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'),
+            backgroundImage: AssetImage('assets/avatar.jpg'),
           ),
-          Text('Duong Thi Ngoc Anh',
+          Text('Hà Thị Minh Huyền',
               style: GoogleFonts.lato(
                 textStyle: Theme.of(context).textTheme.displayLarge,
                 fontSize: 24,
@@ -39,13 +39,19 @@ class _HomePageState extends State<HomePage> {
           Card(
              child: ListTile(
                leading: const Icon(Icons.phone),
-               title:const Text('0889190484')
+               title:const Text('0387678231')
              ),
           ),
           Card(
             child: ListTile(
+              leading: const Icon(Icons.badge),
+              title: const Text('MSV: 23IT.B086'),
+            ),
+          ),
+          Card(
+            child: ListTile(
               leading: const Icon(Icons.email),
-              title: const Text('anhdtn.22git@vku.udn.vn')
+              title: const Text('huyenhtm.23itb@vku.udn.vn')
             ),
           )
         ],

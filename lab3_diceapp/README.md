@@ -1,28 +1,39 @@
-# lab03_diceapp
+# Lab 3 — Dice App
 
-A new Flutter project.
+**Sinh viên:** Hà Thị Minh Huyền
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-
-## Output
-
-![recording-lab03](https://github.com/user-attachments/assets/94f23497-e84f-4710-b4e8-b445f7fb0cda)
-
-
-Note : You can download the video dice app from https://drive.google.com/file/d/1Pg787vXp2UGRAdBZuLZ3QiXbAsbZzR29/view?usp=drive_link
+**MSV:** 23IT.B086
 
 ## Mô tả
 
-Ứng dụng hiển thị hai viên xúc xắc bên cạnh nhau. Khi người dùng chạm vào một viên bất kỳ, cả hai xúc xắc sẽ "lắc" – tức là sẽ hiện ra một số ngẫu nhiên từ 1 đến 6, tương ứng với mặt xúc xắc.
+Ứng dụng gieo hai viên xúc xắc. Chạm vào một trong hai viên sẽ tạo ngẫu nhiên hai số từ 1 đến 6 và cập nhật hình tương ứng.
 
+## Kiến thức sử dụng
+
+StatefulWidget, setState, Random, Row, Expanded và ảnh assets.
+
+## Chạy ứng dụng
+
+```sh
+cd lab3_diceapp
+flutter pub get
+flutter run -d chrome
+```
+
+## Kịch bản demo
+
+Chạm nhiều lần vào xúc xắc và quan sát hai mặt thay đổi.
+
+## Ảnh và video
+
+Ảnh và video được ghi từ bản web chạy trên Chrome, khung hình 430 × 932.
+
+![Giao diện Dice App](demo/01-screen.png)
+
+[Xem video MP4](demo/demo.mp4) · [Bản WebM](demo/demo.webm)
+
+Thông tin ghi hình và lỗi JavaScript (nếu có): [capture.json](demo/capture.json).
+
+### Kết quả thao tác
+
+![Kết quả](demo/02-result.png)

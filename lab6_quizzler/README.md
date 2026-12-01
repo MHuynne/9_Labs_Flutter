@@ -1,34 +1,39 @@
-# lab6_quizzler
+# Lab 6 — Quizzler
 
-A new Flutter project.
+**Sinh viên:** Hà Thị Minh Huyền
 
-## Getting Started
+**MSV:** 23IT.B086
 
-This project is a starting point for a Flutter application.
+## Mô tả
 
-A few resources to get you started if this is your first Flutter project:
+Trò chơi gồm bốn câu hỏi đúng/sai. Mỗi câu trả lời thêm biểu tượng đúng hoặc sai vào thanh kết quả. Sau câu cuối, hộp thoại hoàn thành cho phép bắt đầu lại.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Kiến thức sử dụng
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Mô hình Question, danh sách câu hỏi, quản lý trạng thái và AlertDialog.
 
-## Demo
+## Chạy ứng dụng
 
-![Demo App](images/lab6_quizzler.gif)
+```sh
+cd lab6_quizzler
+flutter pub get
+flutter run -d chrome
+```
 
-## Mô tả 
+## Kịch bản demo
 
-Ứng dụng hiển thị câu hỏi trắc nghiệm dạng đúng/sai.
+Chọn False, True, True, False; quan sát thanh kết quả và hộp thoại hoàn thành.
 
-Có hai nút bấm: ✅ True và ❌ False.
+## Ảnh và video
 
-Khi người dùng chọn đáp án:
+Ảnh và video được ghi từ bản web chạy trên Chrome, khung hình 430 × 932.
 
-Một icon ✅ hoặc ❌ sẽ được thêm vào thanh kết quả phía dưới (scorekeeper).
+![Giao diện Quizzler](demo/01-screen.png)
 
-Câu hỏi tiếp theo được hiển thị.
+[Xem video MP4](demo/demo.mp4) · [Bản WebM](demo/demo.webm)
 
-Khi làm hết câu hỏi, có thể hiện thông báo "Hết câu hỏi" và reset lại.
+Thông tin ghi hình và lỗi JavaScript (nếu có): [capture.json](demo/capture.json).
+
+### Kết quả thao tác
+
+![Kết quả](demo/02-result.png)

@@ -1,36 +1,39 @@
-# lab04_magic8ballapp
+# Lab 4 — Magic 8 Ball
 
-A new Flutter project.
+**Sinh viên:** Hà Thị Minh Huyền
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-
-## Output 
-
-![recording-lab04](https://github.com/user-attachments/assets/da62f95f-ec5b-4f8c-84c6-6f54116c5c06)
-
-Note: You can download the video Magic 8 Ball App from https://drive.google.com/file/d/1_PzEJ-zYEBskMB87jYGswsWXLPOu_iBj/view?usp=drive_link
+**MSV:** 23IT.B086
 
 ## Mô tả
-Ứng dụng hiển thị một quả cầu tiên tri. Khi người dùng chạm vào quả cầu, hình ảnh sẽ thay đổi ngẫu nhiên – tương ứng với một câu trả lời như:
 
-Yes
+Ứng dụng quả cầu trả lời ngẫu nhiên. Người dùng nghĩ đến một câu hỏi rồi chạm vào quả cầu để chọn một trong năm hình câu trả lời.
 
-No
+## Kiến thức sử dụng
 
-Ask again later
+StatefulWidget, Random, TextButton và Image.asset.
 
-The answer is
+## Chạy ứng dụng
 
+```sh
+cd lab4_magic8ballapp
+flutter pub get
+flutter run -d chrome
+```
 
+## Kịch bản demo
 
+Chạm nhiều lần vào quả cầu và quan sát câu trả lời.
+
+## Ảnh và video
+
+Ảnh và video được ghi từ bản web chạy trên Chrome, khung hình 430 × 932.
+
+![Giao diện Magic 8 Ball](demo/01-screen.png)
+
+[Xem video MP4](demo/demo.mp4) · [Bản WebM](demo/demo.webm)
+
+Thông tin ghi hình và lỗi JavaScript (nếu có): [capture.json](demo/capture.json).
+
+### Kết quả thao tác
+
+![Kết quả](demo/02-result.png)

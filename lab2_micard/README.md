@@ -1,28 +1,37 @@
-# lab2_micard
+# Lab 2 — MiCard
 
-A new Flutter project.
+**Sinh viên:** Hà Thị Minh Huyền
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**MSV:** 23IT.B086
 
 ## Mô tả
 
-Ứng dụng hiển thị một danh thiếp ảo gồm:
+Danh thiếp cá nhân của Hà Thị Minh Huyền, gồm ảnh hoa đại diện, nghề nghiệp Mobile developer, số điện thoại, MSV 23IT.B086 và email. Ảnh đại diện được lưu cục bộ trong assets/avatar.jpg.
 
-Ảnh đại diện tròn ở giữa màn hình.
+## Kiến thức sử dụng
 
-Tên của bạn – với font chữ nổi bật.
+Column, CircleAvatar, Card, ListTile, Icon và Google Fonts.
 
-Nghề nghiệp / vị trí làm việc – với chữ in hoa nhẹ nhàng.
+## Chạy ứng dụng
 
-Thông tin liên hệ – như số điện thoại và email, mỗi thông tin nằm trong một Card có icon minh họa.
+```sh
+cd lab2_micard
+flutter pub get
+flutter run -d chrome
+```
+
+## Kịch bản demo
+
+Mở danh thiếp, kiểm tra tên có dấu, MSV và các dòng thông tin liên hệ.
+
+## Ảnh và video
+
+Ảnh và video được ghi từ bản web chạy trên Chrome, khung hình 430 × 932.
+
+![Giao diện MiCard](demo/01-screen.png)
+
+[Xem video MP4](demo/demo.mp4) · [Bản WebM](demo/demo.webm)
+
+Thông tin ghi hình và lỗi JavaScript (nếu có): [capture.json](demo/capture.json).
+
+Ảnh hoa: [Unsplash](https://images.unsplash.com/photo-1490750967868-88aa4486c946), lưu tại `assets/avatar.jpg`.

@@ -1,20 +1,39 @@
-# lab7_destini
+# Lab 7 — Destini
 
-A new Flutter project.
+**Sinh viên:** Hà Thị Minh Huyền
 
-## Getting Started
+**MSV:** 23IT.B086
 
-This project is a starting point for a Flutter application.
+## Mô tả
 
-A few resources to get you started if this is your first Flutter project:
+Truyện tương tác tiếng Việt: người chơi gặp người lạ vào ban đêm và lựa chọn hướng đi để chuyển đến tình huống hoặc kết thúc tương ứng.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Kiến thức sử dụng
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Tách dữ liệu Story và điều hướng StoryBrain, setState, Visibility và ảnh nền.
 
-## Demo
+## Chạy ứng dụng
 
-![Demo App](images/lab7_destini.gif)
+```sh
+cd lab7_destini
+flutter pub get
+flutter run -d chrome
+```
+
+## Kịch bản demo
+
+Chọn Chạy trốn, sau đó Vào nhà để xem kết thúc. Bản hiện tại ẩn cả hai nút ở đoạn kết; tải lại ứng dụng để chơi lại.
+
+## Ảnh và video
+
+Ảnh và video được ghi từ bản web chạy trên Chrome, khung hình 430 × 932.
+
+![Giao diện Destini](demo/01-screen.png)
+
+[Xem video MP4](demo/demo.mp4) · [Bản WebM](demo/demo.webm)
+
+Thông tin ghi hình và lỗi JavaScript (nếu có): [capture.json](demo/capture.json).
+
+### Kết quả thao tác
+
+![Kết quả](demo/02-result.png)

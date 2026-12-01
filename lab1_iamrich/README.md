@@ -1,26 +1,35 @@
-# lab1
+# Lab 1 — I Am Rich
 
-A new Flutter project.
+**Sinh viên:** Hà Thị Minh Huyền
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**MSV:** 23IT.B086
 
 ## Mô tả
 
-Ứng dụng "I Am Rich" chỉ có một màn hình đơn giản với các thành phần sau:
+Ứng dụng làm quen với Flutter, hiển thị thanh tiêu đề “I am rich” và hình viên đá quý ở giữa nền xám.
 
-Một thanh tiêu đề (AppBar) ghi dòng chữ “I Am Rich”.
+## Kiến thức sử dụng
 
-Ở giữa màn hình là một hình ảnh viên kim cương.
+Scaffold, AppBar, Center và Image với ảnh trong assets.
 
-Ứng dụng không có chức năng đặc biệt nào ngoài việc hiển thị giao diện này.
+## Chạy ứng dụng
+
+```sh
+cd lab1_iamrich
+flutter pub get
+flutter run -d chrome
+```
+
+## Kịch bản demo
+
+Mở ứng dụng và quan sát tiêu đề, ảnh cùng cách căn giữa.
+
+## Ảnh và video
+
+Ảnh và video được ghi từ bản web chạy trên Chrome, khung hình 430 × 932.
+
+![Giao diện I Am Rich](demo/01-screen.png)
+
+[Xem video MP4](demo/demo.mp4) · [Bản WebM](demo/demo.webm)
+
+Thông tin ghi hình và lỗi JavaScript (nếu có): [capture.json](demo/capture.json).
